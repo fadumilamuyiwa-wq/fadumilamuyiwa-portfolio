@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muyiwa Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border: none;
+            background: #00b894;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        nav {
+            background: #444;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .gallery img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            .gallery img {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Fadumila Muyiwa</h1>
+        <p>Remote IT Support | AI Prompt Engineer | Tech Enthusiast</p>
+
+        <button onclick="showMessage()">Click Me</button>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+            I am a Computer Science graduate with experience in IT support,
+            remote assistance, online tools, and AI prompt engineering.
+            I enjoy learning technology and building digital solutions.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>IT Support</li>
+            <li>AI Prompt Engineering</li>
+            <li>Remote Support</li>
+        </ul>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+
+        <h3>National Industrial Court of Nigeria</h3>
+        <p>Worked in IT Support handling computer systems and technical assistance.</p>
+
+        <h3>Online AI Prompt Engineer</h3>
+        <p>Creating prompts and assisting with AI-related tasks and research.</p>
+    </section>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+
+        <div class="gallery">
+            <img src="images/pic1.jpg" alt="Picture 1">
+            <img src="images/pic2.jpg" alt="Picture 2">
+            <img src="images/pic3.jpg" alt="Picture 3">
+            <img src="images/pic4.jpg" alt="Picture 4">
+            <img src="images/pic5.jpg" alt="Picture 5">
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p>Email: fadumilamuyiwa@gmail.com</p>
+        <p>Phone: 07049937754</p>
+        <p>Location: Akure, Ondo State, Nigeria</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Fadumila Muyiwa</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("Welcome to Muyiwa's Website!");
+        }
+    </script>
+
+</body>
+</html>
